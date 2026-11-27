@@ -4,14 +4,13 @@ import { ic } from './ui.js';
 // Each scene is a backdrop plus a live laptop screen. game.js sets data-<task>="waiting|running|done|failed..."
 // on the scene root and CSS turns that into visible reactions.
 
-export function avatar(skin = '#c98e6a', hair = '#1d1a24', shirt = '#7c5cff', cls = '') {
+export function avatar(skin = '#c98e6a', hair = '#1d1a24', shirt = '#3a4a6b', cls = '') {
   return `<svg class="avatar ${cls}" viewBox="0 0 120 140" aria-hidden="true">
-    <path d="M14 140c4-34 22-50 46-50s42 16 46 50z" fill="${shirt}"/>
-    <rect x="50" y="70" width="20" height="22" rx="8" fill="${skin}"/>
-    <ellipse cx="60" cy="52" rx="26" ry="30" fill="${skin}"/>
-    <path d="M33 50c-2-24 14-36 28-36 18 0 30 12 28 34-6-12-18-18-30-16-10 2-18 8-26 18z" fill="${hair}"/>
-    <circle class="eye" cx="50" cy="56" r="3" fill="#1b1b22"/><circle class="eye" cx="70" cy="56" r="3" fill="#1b1b22"/>
-    <path class="mouth" d="M52 70q8 6 16 0" stroke="#1b1b22" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M10 140c3-36 24-54 50-54s47 18 50 54z" fill="${shirt}"/>
+    <path d="M48 74h24v18a12 12 0 0 1-24 0z" fill="${skin}" opacity=".9"/>
+    <ellipse cx="60" cy="50" rx="24" ry="28" fill="${skin}"/>
+    <path d="M35 46c0-22 13-32 26-32 16 0 27 11 26 31-6-9-16-14-27-13-10 1-18 6-25 14z" fill="${hair}"/>
+    <path d="M36 52c3 12 12 22 24 22s21-10 24-22" fill="none" stroke="#000" stroke-opacity=".08" stroke-width="6"/>
   </svg>`;
 }
 
@@ -43,7 +42,7 @@ const SCENES = {
         <div class="tile them">${avatar('#a8714f', '#2b2b2b', '#334155')}<span class="name">${t('scene.interview.them')}</span></div>
         <div class="tile you">
           <div class="room"><i class="poster"></i><i class="poster p2"></i><i class="clothes"></i><i class="clothes c2"></i><i class="cup"></i></div>
-          ${avatar('#c98e6a', '#1d1a24', '#7c5cff')}
+          ${avatar('#c98e6a', '#1d1a24', '#3a4a6b')}
           <span class="name">${t('scene.interview.you')}</span>
           <span class="chip-ok blur-chip">${ic('sparkle')}${t('scene.interview.blurred')}</span>
         </div>
@@ -58,7 +57,7 @@ const SCENES = {
     <div class="backdrop hostel"><div class="fairy"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
     ${win(t('scene.reel.app'), `
       <div class="reel-wrap">
-        <div class="phone"><div class="phone-bg"></div>${avatar('#b77a55', '#3b2416', '#ff5a8a', 'dancer')}
+        <div class="phone"><div class="phone-bg"></div>${avatar('#b77a55', '#3b2416', '#e85a8a', 'dancer')}
           <div class="subs">${t('scene.reel.subs')}</div>
           <div class="hearts"><i>${ic('star')}</i><i>${ic('star')}</i><i>${ic('star')}</i></div>
         </div>

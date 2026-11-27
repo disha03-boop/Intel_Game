@@ -1,10 +1,11 @@
-const VERSION = 'lvl-v2';
+const VERSION = 'lvl-v3';
 const CORE = [
   '/',
   '/assets/icon.svg',
   '/assets/icons.svg',
   '/css/app.css',
   '/css/game.css',
+  '/css/theme.css',
   '/i18n/en.json',
   '/i18n/hi.json',
   '/i18n/hinglish.json',

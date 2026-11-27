@@ -22,13 +22,26 @@ export function colourName(name) {
 
 export function laptopSVG(colour, cls = '') {
   const c = colourHex(colour);
-  return `<svg class="laptop ${cls}" viewBox="0 0 200 130" aria-hidden="true">
-    <rect x="30" y="8" width="140" height="92" rx="8" fill="${c}"/>
-    <rect x="38" y="16" width="124" height="76" rx="3" fill="#0b0f1a"/>
-    <rect x="38" y="16" width="124" height="76" rx="3" fill="url(#scr)" opacity=".5"/>
-    <path d="M10 104 h180 l-10 14 H20 z" fill="${c}"/>
-    <rect x="86" y="104" width="28" height="4" rx="2" fill="#000" opacity=".25"/>
-    <defs><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22e4ff"/><stop offset="1" stop-color="#7c5cff"/></linearGradient></defs>
+  const id = 'l' + Math.random().toString(36).slice(2, 7);
+  return `<svg class="laptop ${cls}" viewBox="0 0 220 140" aria-hidden="true">
+    <defs>
+      <linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity=".75"/></linearGradient>
+      <linearGradient id="${id}s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1a2e"/><stop offset=".55" stop-color="#0a2540"/><stop offset="1" stop-color="#05101d"/></linearGradient>
+      <linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect x="34" y="6" width="152" height="100" rx="7" fill="#0d1017"/>
+    <rect x="36.5" y="8.5" width="147" height="95" rx="5" fill="url(#${id}s)"/>
+    <rect x="46" y="20" width="54" height="5" rx="2" fill="#00c7fd" opacity=".55"/>
+    <rect x="46" y="31" width="80" height="3" rx="1.5" fill="#fff" opacity=".18"/>
+    <rect x="46" y="38" width="64" height="3" rx="1.5" fill="#fff" opacity=".12"/>
+    <rect x="46" y="52" width="40" height="34" rx="3" fill="#fff" opacity=".06"/>
+    <rect x="92" y="52" width="40" height="34" rx="3" fill="#fff" opacity=".06"/>
+    <rect x="138" y="52" width="36" height="34" rx="3" fill="#00c7fd" opacity=".1"/>
+    <path d="M36.5 8.5 h60 l-40 95 h-20 z" fill="url(#${id}g)"/>
+    <circle cx="110" cy="7.4" r="1" fill="#333"/>
+    <path d="M14 108 h192 a3 3 0 0 1 2.6 4.5 l-3.2 5.2 a6 6 0 0 1-5.1 2.8 H19.7 a6 6 0 0 1-5.1-2.8 l-3.2-5.2 A3 3 0 0 1 14 108 z" fill="url(#${id}b)"/>
+    <rect x="92" y="108" width="36" height="3" rx="1.5" fill="#000" opacity=".25"/>
+    <rect x="14" y="108" width="192" height="1.2" fill="#fff" opacity=".35"/>
   </svg>`;
 }
 
@@ -41,7 +54,7 @@ export function face(n) {
 
 export function faceScale(selected) {
   return `<div class="faces">${[1, 2, 3, 4, 5].map(n =>
-    `<button class="face-btn ${selected === n ? 'on' : ''}" data-face="${n}" aria-label="${n}">${face(n)}<small>${n}</small></button>`).join('')}</div>`;
+    `<button class="face-btn ${selected === n ? 'on' : ''}" data-face="${n}" aria-label="${n}"><span class="num">${n}</span></button>`).join('')}</div>`;
 }
 
 export function modal(html, onClose) {

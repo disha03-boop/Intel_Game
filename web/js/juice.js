@@ -4,7 +4,7 @@ let parts = [];
 let running = false;
 let audio = null;
 
-export const COLORS = { ai: '#22e4ff', typ: '#ff5a4e', good: '#3ddc97', gold: '#ffd166' };
+export const COLORS = { ai: '#00c7fd', typ: '#f05252', good: '#2fd18a', gold: '#e9c46a' };
 
 function resize() {
   const d = devicePixelRatio || 1;
@@ -19,10 +19,15 @@ function tick() {
   g.clearRect(0, 0, innerWidth, innerHeight);
   parts = parts.filter(p => (p.life -= 16) > 0);
   for (const p of parts) {
-    p.x += p.vx; p.y += p.vy; p.vy += 0.25;
-    g.globalAlpha = Math.max(0, p.life / p.max);
+    p.x += p.vx; p.y += p.vy; p.vx *= 0.95; p.vy = p.vy * 0.95 + 0.08;
+    const a = Math.max(0, p.life / p.max);
+    g.globalAlpha = a;
     g.fillStyle = p.c;
-    g.fillRect(p.x, p.y, p.s, p.s);
+    g.shadowColor = p.c;
+    g.shadowBlur = 12;
+    g.beginPath();
+    g.arc(p.x, p.y, p.s * (0.5 + a * 0.5), 0, Math.PI * 2);
+    g.fill();
   }
   g.globalAlpha = 1;
   if (parts.length) requestAnimationFrame(tick); else running = false;
@@ -31,7 +36,7 @@ function tick() {
 export function burst(x, y, color = COLORS.ai, n = 14) {
   for (let i = 0; i < n; i++) {
     const a = Math.random() * Math.PI * 2, v = 2 + Math.random() * 5;
-    parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 2, s: 3 + Math.random() * 5, c: color, life: 500 + Math.random() * 300, max: 800 });
+    parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 2, s: 1.5 + Math.random() * 2.5, c: color, life: 500 + Math.random() * 300, max: 800 });
   }
   if (!running) { running = true; requestAnimationFrame(tick); }
 }
