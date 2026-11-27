@@ -1,0 +1,594 @@
+{
+ "app": {
+  "tagline": "Looks se pick karo. Legs se survive karo."
+ },
+ "attract": {
+  "lines": [
+   "Wi-Fi: gayab.",
+   "Battery: 3 percent.",
+   "Processor: garam.",
+   "Din nikaal paoge?"
+  ],
+  "start": "Start karne ke liye tap karo",
+  "best_none": "Aaj ke pehle survivor bano",
+  "best": "Aaj ka best survivor: {initials}, score {score}",
+  "staff": "Staff ka score beat karo: {score}"
+ },
+ "start": {
+  "title": "Survive karne ke liye ready?",
+  "solo": "Solo",
+  "solo_sub": "Lagbhag 4 minute",
+  "duel": "Duel",
+  "duel_sub": "2 players",
+  "quick": "Time kam hai? Quick (3 min)",
+  "go": "Start",
+  "bigger_text": "Bada text",
+  "left_hand": "Left handed"
+ },
+ "intent": {
+  "title": "Aaj AI PC kitna chahiye?",
+  "low": "Zyada nahi",
+  "high": "Bahut zyada",
+  "pick2": "Sabse zaroori 2 chuno",
+  "budget": "Tumhara budget?"
+ },
+ "priority": {
+  "Looks": "Looks",
+  "Price": "Price",
+  "Battery": "Battery",
+  "Speed": "Speed",
+  "Privacy": "Privacy",
+  "Gaming": "Gaming"
+ },
+ "duel": {
+  "player": "Player {n}",
+  "p": "P{n}",
+  "ready": "Ready ho to tap karo",
+  "tie": "Barabar!",
+  "wins": "Player {n} jeet gaya!"
+ },
+ "gut": {
+  "title": "5 second. Kaunsa laptop ghar le jaoge?",
+  "pick_one": "Ek chuno!",
+  "looks": "Looks 10/10",
+  "now_legs": "Looks set. Ab legs test karte hain.",
+  "good_eye": "Acchi nazar. Ab dekhte hain kyun."
+ },
+ "chip": {
+  "older": "Purani generation ka chip"
+ },
+ "lane": {
+  "typical": "Typical Laptop",
+  "ai": "Intel AI PC"
+ },
+ "r7": {
+  "title": "Shelf Sniper: asli AI PC tap karo",
+  "title_short": "Shelf Sniper",
+  "scenario": "Ab pata hai andar kya hai. Colour nahi, tag padho.",
+  "hint": "Asli AI PC tap karo",
+  "q": "Sawal {n} / 3",
+  "memory": "memory",
+  "right": "Sahi!",
+  "wrong": "Nahi yaar.",
+  "timeout": "Time khatam.",
+  "why1": "Core Ultra aur Series 3 ka matlab poora AI engine andar hai.",
+  "why2": "Ultra ke bina Core Series 3 AI-ready hai: value accha, AI halka. Core Ultra Series 3 poora AI PC hai.",
+  "why3": "Colour sundar, chip purana. Simple dikhne wala Core Ultra Series 3, 16 GB wala asli AI PC hai."
+ },
+ "ui": {
+  "tap_continue": "Aage ke liye tap karo",
+  "next": "Aage",
+  "back": "Peeche",
+  "close": "Band karo",
+  "sound_on": "Sound on",
+  "sound_off": "Sound off"
+ },
+ "badge": {
+  "offline": "Offline",
+  "private": "Private",
+  "cool": "Cool",
+  "smooth": "Smooth",
+  "allday": "All-day",
+  "future": "Future-ready",
+  "spotter": "Spotter"
+ },
+ "rigged": {
+  "chip": "Kya yeh fixed hai?",
+  "title": "Sahi sawal. Aise kaam karta hai.",
+  "lines": [
+   "Dono din same tasks, same time pe. Sirf andar ka chip badalta hai.",
+   "Kuch bhi fail hone ke liye scripted nahi: heat, battery aur Wi-Fi har chip ke rules follow karte hain, aur score tumhare taps se aata hai.",
+   "Proof chahiye? Proof Passport se isi store ke asli laptop pe khud check karo."
+  ]
+ },
+ "reveal": {
+  "title": "Tumne colour aur price se chuna. Andar yeh tha.",
+  "your_pick": "Tumhara pick",
+  "note": "Sasta matlab bura nahi. Par andar kya hai, pata hona chahiye.",
+  "next": "Mera match dikhao",
+  "next_inside": "Mere pick ke andar kya tha?"
+ },
+ "engine": {
+  "cloud": "Cloud AI",
+  "cpu": "Processor",
+  "cpu_sub": "CPU",
+  "gpu": "Graphics",
+  "gpu_sub": "GPU",
+  "npu": "AI Engine",
+  "npu_sub": "Chip ke andar",
+  "not_in_chip": "Is chip mein nahi"
+ },
+ "match": {
+  "your_match": "Tumhara match,",
+  "emi": "Lagbhag Rs {amount} per month, {months} months ke liye (indicative, billing pe offers check karo).",
+  "shelf": "Yahan milega: {shelf}",
+  "compare": "Doosre AI laptops se compare kaise hai?",
+  "closest": "Is budget mein abhi stock nahi. Yeh sabse kareeb options hain.",
+  "empty": "Staff se poochho: AI PC shelf restock ho rahi hai."
+ },
+ "tick": {
+  "ultra": "Intel Core Ultra, Series 3",
+  "core3": "Intel Core Series 3: AI-ready, halka AI",
+  "verified": "Staff verified AI PC",
+  "ask_verify": "Staff se AI PC badge verify karwao",
+  "specs": "{ram} GB memory, {wh} Wh battery",
+  "specs_low": "{ram} GB memory: upgrade ke baare mein poochho"
+ },
+ "reason": {
+  "battery": "Battery ke liye chuna: {wh} Wh",
+  "speed": "Speed ke liye chuna: {ram} GB memory",
+  "gaming_arc12": "Gaming ke liye chuna: yahan ke sabse strong graphics",
+  "gaming_arc4": "Gaming ke liye chuna: patle laptop mein smooth graphics",
+  "gaming_basic": "Gaming ke liye chuna: light games",
+  "privacy_ultra": "Privacy ke liye chuna: poora AI engine laptop pe",
+  "privacy_core3": "Privacy ke liye chuna: AI-ready engine laptop pe",
+  "looks": "Looks ke liye chuna: {colours} colours, {kg} kg",
+  "price": "Price ke liye chuna: AI PC {price} mein",
+  "all": "Balance ke liye chuna: {ram} GB memory, {wh} Wh battery"
+ },
+ "label": {
+  "full_ai_pc": "Poora AI PC",
+  "value": "Value pick",
+  "stretch": "Stretch pick: {more} zyada",
+  "ai_ready_value": "AI-ready, tumhare budget mein best value",
+  "ai_ready": "AI-ready",
+  "stretch_full": "Poore AI PC ke liye {more} zyada"
+ },
+ "sticker": {
+  "button": "Sticker Test",
+  "title": "Sticker Test: 3 checks, koi bhi shelf, 10 second",
+  "items": [
+   "Sticker pe Intel Core Ultra aur Series 3 likha ho. Ultra ke bina Intel Core Series 3 AI-ready hai: value accha, AI halka.",
+   "AI PC badge ho, ya price tag pe Staff verified AI PC tick ho.",
+   "16 GB memory aur battery size (Wh) likha ho."
+  ],
+  "short": [
+   "Intel Core Ultra + Series 3",
+   "AI PC badge ya Staff verified tick",
+   "16 GB memory aur battery Wh likha"
+  ]
+ },
+ "persona": {
+  "vault_keeper": "Vault Keeper",
+  "unplugged_nomad": "Unplugged Nomad",
+  "frame_warrior": "Frame Warrior",
+  "reel_machine": "Reel Machine",
+  "aesthetic_creator": "Aesthetic Creator",
+  "smart_spender": "Smart Spender",
+  "all_rounder": "All-Rounder"
+ },
+ "compare": {
+  "title": "Intel AI PC ka comparison",
+  "rows": [
+   {
+    "k": "AI speed",
+    "other": "Kuch doosre AI laptop chips bada AI engine number dikhate hain.",
+    "intel": "Roz ke AI apps ke liye strong AI engine."
+   },
+   {
+    "k": "Graphics",
+    "other": "Kuch doosre chips extreme built-in graphics mein aage hain.",
+    "intel": "Patle laptop mein games ke liye strong graphics."
+   },
+   {
+    "k": "Battery",
+    "other": "Kuch doosre chips lambi battery ke liye jaane jaate hain.",
+    "intel": "Leaders ke kareeb, aur shelf pe Wh check kar sakte ho."
+   },
+   {
+    "k": "Apps aur games",
+    "other": "Kuch apps ko doosre chips pe extra steps chahiye.",
+    "intel": "Jo apps aur games use karte ho, normal chalte hain."
+   },
+   {
+    "k": "Price range",
+    "other": "Brand ke hisaab se options.",
+    "intel": "Har budget mein AI-ready aur poore AI PC options."
+   }
+  ],
+  "closing": "Intel: koi weak spot nahi, aur tumhare saare apps aur games normal chalte hain.",
+  "apps": "Apne apps check karo",
+  "runs": "Normal chalta hai",
+  "note": "Sirf checked apps dikhte hain. Baaki ke liye staff se poochho."
+ },
+ "finish": {
+  "fun": "Maza aaya?",
+  "intent": "Ab AI PC kitna chahiye?",
+  "code": "Tumhara claim code",
+  "code_hint": "Billing pe dikhao",
+  "my_card": "Mera card",
+  "parent_card": "Mummy-papa ko convince karo",
+  "scan_me": "Scan karo, WhatsApp pe tumhara card khulega",
+  "scan_parent": "Scan karke parents ko facts bhejo",
+  "qr_offline": "QR offline hai. Code likh lo: {code}",
+  "initials": "Score {score}. Apne initials daalo:",
+  "initials_label": "Initials",
+  "save": "Save",
+  "rank": "Aaj tum number {rank} ho!",
+  "saved": "Save ho gaya!",
+  "replay": "Baaki rounds khelo",
+  "done": "Ho gaya"
+ },
+ "lead": {
+  "toggle": "Phone pe offers pao (18+)",
+  "age": "Main 18 saal ya usse bada hoon",
+  "name": "Tumhara naam",
+  "phone": "Phone number",
+  "consent": "Main sehmat hoon ki {store} is laptop ke baare mein mujhse contact kar sakta hai. Mera number sirf is store device pe rahega aur request pe delete hoga.",
+  "send": "Bhejo",
+  "need_consent": "Consent box tick karo.",
+  "thanks": "Thanks! Staff contact karega.",
+  "error": "Abhi save nahi hua. Staff se poochho."
+ },
+ "wa": {
+  "header": "{store} pe mera Looks vs Legs result",
+  "persona": "Main hoon {persona}",
+  "emi": "Lagbhag {amount} per month, {months} months (indicative)",
+  "shelf": "Shelf: {shelf}",
+  "ticks": "Sticker Test:",
+  "code": "Claim code: {code}",
+  "parent_header": "Yeh laptop kyun",
+  "parent_lines": [
+   "Iska AI internet ke bina bhi chalta hai.",
+   "Zyada chalega: agle kuch saal ke liye bana hai, badi battery ke saath.",
+   "Files laptop pe hi rehti hain, bahar nahi jaati."
+  ],
+  "price": "Price: {price}",
+  "store": "Store: {store}"
+ },
+ "handoff": {
+  "title": "Asli mein dekhna hai?",
+  "shelf": "Shelf pe dikhao",
+  "try": "Khud try karo",
+  "try_sub": "Proof Passport: 3 quick tests",
+  "staff_coming": "Staff aa raha hai. {shelf} pe milega.",
+  "new": "Naya game",
+  "auto": "Yeh screen 20 second mein reset hogi."
+ },
+ "passport": {
+  "title": "Proof Passport",
+  "live": "Isi laptop pe live",
+  "recorded": "Recorded demo",
+  "stamped": "Stamp laga",
+  "watch": "Demo dekho",
+  "stamp_btn": "Staff: stamp",
+  "done": "Finish",
+  "error": "Stamp ke liye staff login aur store server chahiye.",
+  "offline": {
+   "title": "Offline test",
+   "steps": [
+    "Airplane mode on karo.",
+    "AI se summary ya image banwao.",
+    "Bina internet ke poora hote dekho."
+   ],
+   "demo": [
+    "Airplane mode: on",
+    "Notes ki summary ban rahi hai...",
+    "Ho gaya. Internet use nahi hua."
+   ]
+  },
+  "cool": {
+   "title": "Cool aur quiet test",
+   "steps": [
+    "Background blur ke saath video call start karo.",
+    "Task Manager kholo.",
+    "AI engine kaam karta dikhega, processor low rahega."
+   ],
+   "demo": [
+    "Background blur: on",
+    "AI engine: busy",
+    "Processor: low aur cool"
+   ]
+  },
+  "sticker": {
+   "title": "Asli sticker test",
+   "steps": [
+    "Core Ultra aur Series 3 dhoondo.",
+    "AI PC badge ya verified tick dhoondo.",
+    "16 GB aur battery Wh dhoondo."
+   ],
+   "demo": [
+    "Tick 1: Core Ultra, Series 3",
+    "Tick 2: AI PC badge",
+    "Tick 3: 16 GB aur Wh likha"
+   ]
+  }
+ },
+ "round": {
+  "swap": "SWAP TO INTEL AI PC",
+  "skip": "Skip",
+  "combo": "Combo",
+  "simulated": "Simulated"
+ },
+ "intro": {
+  "kicker": "Ek din. Paanch moments.",
+  "title": "Apna din jiyo. Do baar.",
+  "first": "Pehle us laptop pe jo tumne chuna.",
+  "second": "Phir wahi din Intel AI PC pe.",
+  "go": "Mera din shuru karo"
+ },
+ "game": {
+  "inbox": "Tasks",
+  "inbox_empty": "Sab clear. Agla task aa raha hai...",
+  "chip_aipc": "Intel Core Ultra · Series 3",
+  "chip_typical": "Purana chip",
+  "pick_task_first": "Pehle task tap karo",
+  "waiting": "{n} wait mein",
+  "late": "Late",
+  "missed": "Chhoot gaya!",
+  "cant": "Possible nahi",
+  "dead": "Battery khatam. Din khatam.",
+  "day_over": "Din khatam",
+  "gpu_arc": "Intel Arc graphics",
+  "gpu_basic": "Basic graphics",
+  "no_npu": "AI engine nahi",
+  "how": "Task tap karo, phir engine tap karo. Ya drag karke daalo.",
+  "start_day": "Din shuru karo",
+  "your_pick": "Tumhara pick: {colour}",
+  "popular_pick": "Sabse popular: {colour}",
+  "looks_10": "Looks 10/10",
+  "aipc_sub": "Intel Core Ultra Series 3 · 16 GB"
+ },
+ "engine_hint": {
+  "missing": "Is chip mein nahi",
+  "local": "AI engine chahiye",
+  "arc": "Intel Arc graphics chahiye",
+  "kind": "Yahan nahi chalega",
+  "gone": "Late ho gaya",
+  "best": "Best choice",
+  "npu_ai": "Best: cool, fast, bina Wi-Fi",
+  "cpu_ai": "Chalega, par slow aur garam",
+  "gpu_ai_basic": "Slow, ek ek karke",
+  "gpu_ai_arc": "Fast, thodi zyada power",
+  "cpu_gfx": "Slow aur garam",
+  "ok": "Chalega",
+  "cloud_0": "Wi-Fi nahi: atak jayega",
+  "cloud_1": "Weak Wi-Fi: slow",
+  "cloud_2": "Wi-Fi use karega",
+  "leaves": "file laptop se bahar jayegi",
+  "busy": "busy, wait karega"
+ },
+ "kind": {
+  "cpu": "Roz ka kaam",
+  "ai": "AI task",
+  "gfx": "Graphics",
+  "private": "Private"
+ },
+ "wifi": {
+  "0": "Wi-Fi nahi",
+  "1": "Weak Wi-Fi",
+  "2": "Wi-Fi OK"
+ },
+ "heat": {
+  "cool": "Cool",
+  "warm": "Garam",
+  "hot": "Bahut garam",
+  "throttle": "Overheat!"
+ },
+ "tasks": {
+  "open_lecture": "Lecture video kholo",
+  "captions": "Live captions",
+  "summary": "Lecture summary",
+  "save_notes": "Notes save karo",
+  "join_call": "Video call join karo",
+  "blur": "Ganda room blur karo",
+  "noise": "Cafe ka shor hatao",
+  "resume": "AI se resume polish",
+  "share_screen": "Screen share",
+  "import_clips": "Clips import",
+  "remove_bg": "Background hatao",
+  "subtitles": "Auto subtitles",
+  "render": "Reel render",
+  "upscale": "Thumbnail sharp karo",
+  "launch_game": "Game launch",
+  "frames": "Game frames",
+  "voice_noise": "Voice chat saaf karo",
+  "frame_boost": "AI frame boost",
+  "assistant": "AI assistant",
+  "file_search": "Files mein AI search",
+  "translate": "Live translate",
+  "restyle": "AI photo restyle"
+ },
+ "scene": {
+  "lecture": {
+   "clock": "9:00 AM",
+   "title": "Bus mein online lecture",
+   "tip": "Bus mein Wi-Fi nahi. Baad mein hostel ka weak Wi-Fi.",
+   "app": "Lecture: Data Structures",
+   "cap_wait": "Captions load ho rahe...",
+   "cap_on": "...stack matlab last in, first out...",
+   "cap_fail": "Captions nahi. Sir ne kya bola?",
+   "summary": "AI summary",
+   "points": [
+    "Stack: last in, first out",
+    "Queue: first in, first out",
+    "Exam: Unit 3 important"
+   ],
+   "sum_fail": "Summary nahi",
+   "saved": "Notes saved"
+  },
+  "interview": {
+   "clock": "1:00 PM",
+   "title": "Cafe se internship interview",
+   "tip": "Cafe ka Wi-Fi beech mein gayab.",
+   "app": "Video call",
+   "them": "Interviewer",
+   "you": "Tum",
+   "blurred": "Background blur",
+   "connecting": "Connect ho raha...",
+   "clatter": "KHAT!",
+   "clatter2": "Mixer ka shor!",
+   "clean": "Awaaz saaf",
+   "resume": "Resume.pdf (sample)",
+   "polished": "Polished"
+  },
+  "reel": {
+   "clock": "5:00 PM",
+   "title": "Trend khatam hone se pehle reel edit",
+   "tip": "Hostel ka Wi-Fi baar baar gayab.",
+   "app": "Reel editor",
+   "subs": "POV: assignment khatam ho gaya",
+   "render": "Render ho raha",
+   "posted": "Post ho gaya!",
+   "trend_dead": "Trend khatam",
+   "thumb": "Thumbnail"
+  },
+  "game": {
+   "clock": "9:00 PM",
+   "title": "Squad ke saath game night",
+   "tip": "Games ko asli graphics power chahiye.",
+   "app": "Ranked match",
+   "boost": "AI frame boost",
+   "loading": "Loading...",
+   "lag": "LAG!",
+   "squad_noise": "Squad ko fan aur TV sunai de raha",
+   "squad_clear": "Squad: ekdum clear",
+   "squad_fail": "Squad: kuch sunai nahi de raha"
+  },
+  "future": {
+   "clock": "2 saal baad",
+   "title": "Naye AI apps aa gaye",
+   "tip": "Kuch naye AI apps sirf AI engine pe chalte hain.",
+   "app": "App store",
+   "when": "2 saal baad",
+   "installed": "Install ho gaya"
+  }
+ },
+ "coach": {
+  "tap_task": "Ek task! <b>Tap karo.</b>",
+  "everyday": "Roz ka kaam. <b>Processor</b> tap karo.",
+  "ai_task": "Ek <b>AI task</b>. Tap karo.",
+  "no_engine": "Is laptop mein <b>AI engine nahi</b>. <b>Processor</b> kar dega, par slow aur garam. <b>Cloud</b> ko Wi-Fi chahiye, aur bus mein nahi hai. Tum decide karo!",
+  "ai_task_aipc": "Wahi AI task. Tap karo.",
+  "use_npu": "Ise <b>AI Engine</b> ko bhejo. AI ke liye bana: cool, fast, Wi-Fi ki zaroorat nahi."
+ },
+ "react": {
+  "captions": {
+   "done": "Captions on. Ek word miss nahi.",
+   "late": "Captions late aaye.",
+   "fail": "Aadha lecture miss!"
+  },
+  "summary": {
+   "done": "Lecture summary ready. Exam set.",
+   "fail": "Summary nahi. Lambi raat hai."
+  },
+  "blur": {
+   "done": "Ganda room chhup gaya. Phew.",
+   "late": "Blur late. Unhone kapde dekh liye.",
+   "fail": "Interviewer: Yeh... kapde hain?"
+  },
+  "noise": {
+   "done": "Cafe ka shor gayab.",
+   "fail": "Interviewer: Sorry, aawaz nahi aa rahi!"
+  },
+  "resume": {
+   "done": "Resume polished."
+  },
+  "render": {
+   "done": "Reel post! Likes aa rahe.",
+   "late": "Late post. Trend nikal gaya.",
+   "fail": "Trend khatam. Reel flop."
+  },
+  "remove_bg": {
+   "fail": "Reel mein ganda hostel room."
+  },
+  "frames": {
+   "done": "Smooth game. Squad jeet gaya!",
+   "late": "Choppy frames. Bas bach gaye.",
+   "fail": "Squad: bhai tu lag kar raha hai!"
+  },
+  "voice_noise": {
+   "done": "Voice chat ekdum clear.",
+   "fail": "Squad ko tum sunai nahi de rahe."
+  },
+  "frame_boost": {
+   "done": "AI frame boost on!",
+   "fail": "Frame boost ko Intel Arc graphics chahiye."
+  },
+  "assistant": {
+   "done": "AI assistant install.",
+   "fail": "Is AI app ko AI engine chahiye."
+  },
+  "file_search": {
+   "fail": "Yahan files search nahi: AI engine chahiye."
+  },
+  "translate": {
+   "fail": "Live translate ko AI engine chahiye."
+  },
+  "leak": "Tumhara resume laptop se bahar chala gaya.",
+  "stall": "Atak gaya: Wi-Fi nahi",
+  "hot": "Overheat! Sab slow ho gaya."
+ },
+ "swap": {
+  "kicker": "Tumhare pick ne {total} mein se {done} tasks time pe kiye.",
+  "title": "Wahi din. Wahi tasks. Naya chip.",
+  "old_chip": "Purana chip",
+  "new_chip": "Intel Core Ultra · Series 3",
+  "cpu_line": "roz ke apps ke liye fast",
+  "gpu_line": "games, video aur heavy AI",
+  "npu_line": "din bhar AI ke liye: cool, quiet, offline bhi",
+  "go": "Wahi din khelo",
+  "duel_next": "Player 2 Intel AI PC khelega."
+ },
+ "results": {
+  "title": "Wahi din. Do laptops.",
+  "on_time": "Time pe kiye tasks",
+  "battery": "Bachi battery",
+  "overheats": "Kitni baar overheat",
+  "wifi_fails": "Wi-Fi ke liye atka",
+  "leaks": "Laptop se bahar gayi files",
+  "games": "Smooth game rounds",
+  "future": "Chale naye AI apps",
+  "score": "Score",
+  "dead": "Khatam",
+  "you_said": "Tumne bola yeh zaroori hai",
+  "verdict": "Intel AI PC ne {n} tasks zyada kiye. Wahi din, wahi player.",
+  "verdict_even": "Is baar same result.",
+  "caption": "Tumhare apne taps se simulated. Asli result app aur model pe depend karta hai.",
+  "why": "Kyun?",
+  "inside_title": "Chip ke andar kya hua",
+  "in_cpu_t": "Processor",
+  "in_cpu": "Roz ke apps ke liye fast. Processor pe AI chalta hai, par garam, slow aur battery khaata hai.",
+  "in_gpu_t": "Graphics",
+  "in_gpu": "Games, video aur heavy AI. Intel Arc graphics supported games pe AI frame boost deta hai.",
+  "in_npu_t": "AI Engine",
+  "in_npu": "Din bhar chalne wale AI ke liye bana: blur, noise hatana, captions. Cool, quiet, kam battery, offline bhi.",
+  "in_cloud_t": "Cloud AI",
+  "in_cloud": "Accha Wi-Fi chahiye, aur files laptop se bahar jaati hain. AI PC pe apps AI ko laptop pe hi rakh sakte hain."
+ },
+ "powers": {
+  "offline": "Bina Wi-Fi AI chala",
+  "private": "Files laptop pe rahin",
+  "cool": "Kabhi overheat nahi",
+  "allday": "Battery bachi",
+  "smooth": "Smooth game night",
+  "future": "Naye AI apps ke liye ready",
+  "spotter": "Asli AI PC pehchana"
+ },
+ "score": {
+  "total": "Tumhara score",
+  "beat_staff": "Tumne staff ko hara diya!",
+  "staff": "Staff score: {score}",
+  "powers": "Powers unlock hue"
+ }
+}

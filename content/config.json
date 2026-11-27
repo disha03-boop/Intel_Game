@@ -1,0 +1,17 @@
+{
+  "store_name": "Demo Store",
+  "staff_pin": "2580",
+  "reward_text": "Finish the Proof Passport to enter today's store draw.",
+  "default_language": "en",
+  "default_mode": "standard",
+  "emi_months": 12,
+  "emi_note": "",
+  "compare_enabled": true,
+  "live_proof_enabled": true,
+  "passport_enabled": true,
+  "demo_checklist": {"playground": false, "studio_effects": false, "task_manager": false, "airplane": false},
+  "staff_score": 8000,
+  "header_logo": "",
+  "lead_retention_days": 90,
+  "consent_text_version": "v1"
+}

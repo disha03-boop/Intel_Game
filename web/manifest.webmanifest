@@ -1,0 +1,10 @@
+{
+  "name": "Looks vs Legs",
+  "short_name": "Looks vs Legs",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#07090f",
+  "theme_color": "#07090f",
+  "icons": [{"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

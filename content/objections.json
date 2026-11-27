@@ -1,0 +1,9 @@
+[
+  {"id": "cost", "q": "It is costlier", "a": ["Show the EMI per month on the match screen.", "Offer the AI-ready (Core Series 3) pick, then the small stretch to a full AI PC."]},
+  {"id": "chatgpt", "q": "I use ChatGPT on my phone", "a": ["Point at their own result: AI tasks stuck on bus Wi-Fi, and the resume that left the laptop.", "Then do the Proof Passport offline test on the demo unit."]},
+  {"id": "snapdragon", "q": "Snapdragon has more TOPS or longer battery", "a": ["Qualcomm leads NPU TOPS, but TOPS is not the daily experience. Ask which apps and games they use.", "x86 runs them without emulation, and Intel battery claims are near parity. Verify against their apps."]},
+  {"id": "amd", "q": "AMD is better for gaming", "a": ["AMD top chips have strong graphics.", "Core Ultra Arc graphics are competitive in a thin laptop and add AI. Match to budget and games (12-Xe-core models are stronger)."]},
+  {"id": "pink", "q": "I want pink", "a": ["Show AI PCs in the colours the store stocks.", "Never push a non-AI laptop for colour."]},
+  {"id": "parents", "q": "I need to ask my parents", "a": ["Open the finish screen and let them scan the Parent card QR.", "It explains the laptop in three plain lines with price and EMI."]},
+  {"id": "which", "q": "Which one is a real AI PC?", "a": ["Run the Sticker Test on the shelf together:", "Core Ultra + Series 3, AI PC badge or verified tick, 16 GB and battery Wh listed."]}
+]

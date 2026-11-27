@@ -1,0 +1,16 @@
+{
+  "older": [
+    {"model": "Glow 14", "cpu_name": "Intel Core i5 11th Gen", "ram_gb": 8, "price_inr": 52990, "colour": "Lilac"},
+    {"model": "Swift Lite 15", "cpu_name": "Intel Core i3 12th Gen", "ram_gb": 8, "price_inr": 41990, "colour": "Blue"},
+    {"model": "Aura 14", "cpu_name": "Intel Core i7 11th Gen", "ram_gb": 8, "price_inr": 69990, "colour": "Pink"},
+    {"model": "Mint 13", "cpu_name": "Intel Core i5 12th Gen", "ram_gb": 8, "price_inr": 58990, "colour": "Green"}
+  ],
+  "core3": [
+    {"model": "Daybook 14", "cpu_name": "Intel Core 5 Series 3", "ram_gb": 16, "price_inr": 74990, "colour": "Silver"},
+    {"model": "Daybook 15", "cpu_name": "Intel Core 7 Series 3", "ram_gb": 16, "price_inr": 81990, "colour": "Pink"}
+  ],
+  "ultra": [
+    {"model": "Pro 14", "cpu_name": "Intel Core Ultra 5 Series 3", "ram_gb": 16, "price_inr": 89990, "colour": "Graphite"}
+  ],
+  "pastel": ["Lilac", "Pink", "Mint"]
+}

@@ -1,0 +1,13 @@
+{
+  "stamps": [
+    {"id": "offline", "seconds": 30, "staff_steps": ["Turn on Airplane mode.", "Open Intel AI Playground.", "Run a summarise or image task and let it finish."]},
+    {"id": "cool", "seconds": 30, "staff_steps": ["Open a video call app with Windows Studio Effects background blur on.", "Open Task Manager > Performance > NPU.", "Show the NPU working while the CPU stays low."]},
+    {"id": "sticker", "seconds": 30, "staff_steps": ["Find Core Ultra and Series 3 on the sticker.", "Find the AI PC badge or the verified tick.", "Find 16 GB and the battery Wh on the spec sheet."]}
+  ],
+  "checklist": [
+    {"id": "playground", "text": "Intel AI Playground installed (Essentials build on Core Series 3)"},
+    {"id": "studio_effects", "text": "Windows Studio Effects enabled"},
+    {"id": "task_manager", "text": "Task Manager shortcut on the taskbar"},
+    {"id": "airplane", "text": "Airplane mode toggle reachable"}
+  ]
+}

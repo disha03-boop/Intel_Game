@@ -1,0 +1,878 @@
+{
+ "app": {
+  "looks": "LOOKS",
+  "vs": "vs",
+  "legs": "LEGS",
+  "tagline": "Pick by looks. Survive on legs."
+ },
+ "langs": {
+  "en": "English",
+  "hinglish": "Hinglish",
+  "hi": "हिन्दी",
+  "kn": "ಕನ್ನಡ"
+ },
+ "attract": {
+  "lines": [
+   "Wi-Fi: gone.",
+   "Battery: 3 percent.",
+   "Processor: overheating.",
+   "Can you run the day?"
+  ],
+  "start": "Tap to start",
+  "best_none": "Be today's first survivor",
+  "best": "Today's best survivor: {initials} with {score}",
+  "staff": "Beat the staff score: {score}"
+ },
+ "start": {
+  "title": "Ready to survive?",
+  "solo": "Solo",
+  "solo_sub": "About 4 minutes",
+  "duel": "Duel",
+  "duel_sub": "2 players",
+  "quick": "Short on time? Quick (3 min)",
+  "go": "Start",
+  "bigger_text": "Bigger text",
+  "left_hand": "Left handed"
+ },
+ "intent": {
+  "title": "How much do you want an AI PC today?",
+  "low": "Not really",
+  "high": "Very much",
+  "pick2": "Pick 2 that matter most",
+  "budget": "Your budget?"
+ },
+ "priority": {
+  "Looks": "Looks",
+  "Price": "Price",
+  "Battery": "Battery",
+  "Speed": "Speed",
+  "Privacy": "Privacy",
+  "Gaming": "Gaming"
+ },
+ "budget": {
+  "u60": "Under Rs 60k",
+  "60_80": "Rs 60k to 80k",
+  "80_100": "Rs 80k to 1 lakh",
+  "100_130": "Rs 1 to 1.3 lakh",
+  "130p": "Above Rs 1.3 lakh"
+ },
+ "duel": {
+  "player": "Player {n}",
+  "p": "P{n}",
+  "ready": "Tap when ready",
+  "tie": "It's a tie!",
+  "wins": "Player {n} wins!"
+ },
+ "gut": {
+  "title": "5 seconds. Which laptop do you take home?",
+  "pick_one": "Pick one!",
+  "looks": "Looks 10/10",
+  "now_legs": "Looks sorted. Now let's test the legs.",
+  "good_eye": "Good eye. Let's see why it matters."
+ },
+ "chip": {
+  "older": "Older-generation chip"
+ },
+ "intro": {
+  "kicker": "One day. Five moments.",
+  "title": "Live your day. Twice.",
+  "first": "First on the laptop you picked.",
+  "second": "Then the same day on an Intel AI PC.",
+  "go": "Start my day"
+ },
+ "lane": {
+  "typical": "Typical Laptop",
+  "ai": "Intel AI PC"
+ },
+ "round": {
+  "swap": "SWAP TO INTEL AI PC",
+  "skip": "Skip",
+  "combo": "Combo",
+  "simulated": "Simulated"
+ },
+ "r7": {
+  "title": "Shelf Sniper: tap the real AI PC",
+  "title_short": "Shelf Sniper",
+  "scenario": "Now you know what's inside. Read the tag, not the colour.",
+  "hint": "Tap the real AI PC",
+  "q": "Question {n} of 3",
+  "memory": "memory",
+  "right": "Correct!",
+  "wrong": "Not quite.",
+  "timeout": "Time up.",
+  "why1": "Core Ultra plus Series 3 means the full AI engine is inside.",
+  "why2": "Core Series 3 without Ultra is AI-ready: good value, lighter AI. Core Ultra Series 3 is the full AI PC.",
+  "why3": "Pretty colour, older chip. The plainer Core Ultra Series 3 with 16 GB is the real AI PC."
+ },
+ "ui": {
+  "tap_continue": "Tap to continue",
+  "next": "Next",
+  "back": "Back",
+  "close": "Close",
+  "sound_on": "Sound on",
+  "sound_off": "Sound off",
+  "no_data": "Start the store server once to load the game."
+ },
+ "score": {
+  "total": "Your score",
+  "beat_staff": "You beat the staff score!",
+  "staff": "Staff score to beat: {score}",
+  "powers": "Powers unlocked"
+ },
+ "badge": {
+  "offline": "Offline",
+  "private": "Private",
+  "cool": "Cool",
+  "smooth": "Smooth",
+  "allday": "All-day",
+  "future": "Future-ready",
+  "spotter": "Spotter",
+  "hot": "Staff: keen shopper, {shelf}",
+  "shelf": "Staff: shopper waiting at {shelf}"
+ },
+ "rigged": {
+  "chip": "Is this rigged?",
+  "title": "Fair question. Here is how it works.",
+  "lines": [
+   "Both days use the same tasks at the same moments. Only the chip inside changes.",
+   "Nothing is scripted to fail: heat, battery and Wi-Fi follow the rules of each chip, and your own taps decide the score.",
+   "Want proof? The Proof Passport lets you check the same things on a real laptop in this store."
+  ]
+ },
+ "reveal": {
+  "title": "You picked on colour and price. Here is what was inside.",
+  "your_pick": "Your pick",
+  "note": "Cheap does not mean bad. But it is good to know what is inside.",
+  "next": "Find my match",
+  "next_inside": "What was inside my pick?"
+ },
+ "engine": {
+  "cloud": "Cloud AI",
+  "cpu": "Processor",
+  "cpu_sub": "CPU",
+  "gpu": "Graphics",
+  "gpu_sub": "GPU",
+  "npu": "AI Engine",
+  "npu_sub": "In the chip",
+  "not_in_chip": "Not in this chip"
+ },
+ "match": {
+  "your_match": "Your match,",
+  "emi": "From about Rs {amount} per month for {months} months (indicative, check offers at billing).",
+  "shelf": "Find it: {shelf}",
+  "compare": "How does this compare to other AI laptops?",
+  "closest": "Nothing in stock fits that budget right now. These are the closest options.",
+  "empty": "Ask staff: the AI PC shelf is being restocked."
+ },
+ "tick": {
+  "ultra": "Intel Core Ultra, Series 3",
+  "core3": "Intel Core Series 3: AI-ready, lighter AI",
+  "verified": "Staff verified AI PC",
+  "ask_verify": "Ask staff to verify the AI PC badge",
+  "specs": "{ram} GB memory, {wh} Wh battery",
+  "specs_low": "{ram} GB memory: ask staff about upgrades"
+ },
+ "reason": {
+  "battery": "Chosen for Battery: {wh} Wh",
+  "speed": "Chosen for Speed: {ram} GB memory",
+  "gaming_arc12": "Chosen for Gaming: the strongest graphics here",
+  "gaming_arc4": "Chosen for Gaming: smooth graphics in a thin laptop",
+  "gaming_basic": "Chosen for Gaming: light games",
+  "privacy_ultra": "Chosen for Privacy: the full AI engine on the laptop",
+  "privacy_core3": "Chosen for Privacy: AI-ready engine on the laptop",
+  "looks": "Chosen for Looks: {colours} colours, {kg} kg",
+  "price": "Chosen for Price: AI PC at {price}",
+  "all": "Chosen for balance: {ram} GB memory, {wh} Wh battery"
+ },
+ "label": {
+  "full_ai_pc": "Full AI PC",
+  "value": "Value pick",
+  "stretch": "Stretch pick: {more} more",
+  "ai_ready_value": "AI-ready, best value in your budget",
+  "ai_ready": "AI-ready",
+  "stretch_full": "{more} more for a full AI PC"
+ },
+ "sticker": {
+  "button": "Sticker Test",
+  "title": "Sticker Test: 3 checks, any shelf, 10 seconds",
+  "items": [
+   "The sticker says Intel Core Ultra and Series 3. Intel Core Series 3 without Ultra is AI-ready: good value, lighter AI.",
+   "It has an AI PC badge, or the Staff verified AI PC tick on the price tag.",
+   "16 GB memory and a battery size (Wh) are listed."
+  ],
+  "short": [
+   "Intel Core Ultra + Series 3",
+   "AI PC badge or Staff verified tick",
+   "16 GB memory and battery Wh listed"
+  ]
+ },
+ "persona": {
+  "vault_keeper": "Vault Keeper",
+  "unplugged_nomad": "Unplugged Nomad",
+  "frame_warrior": "Frame Warrior",
+  "reel_machine": "Reel Machine",
+  "aesthetic_creator": "Aesthetic Creator",
+  "smart_spender": "Smart Spender",
+  "all_rounder": "All-Rounder"
+ },
+ "compare": {
+  "title": "How Intel AI PCs compare",
+  "rows": [
+   {
+    "k": "AI speed",
+    "other": "Some other AI laptop chips list a bigger AI engine number.",
+    "intel": "A strong AI engine for everyday AI apps."
+   },
+   {
+    "k": "Graphics",
+    "other": "Some other chips lead in extreme built-in graphics.",
+    "intel": "Strong graphics for games in a thin laptop."
+   },
+   {
+    "k": "Battery",
+    "other": "Some other chips are known for long battery life.",
+    "intel": "Close to the leaders, and you can check the Wh on the shelf."
+   },
+   {
+    "k": "Apps and games",
+    "other": "Some apps need extra steps on other chips.",
+    "intel": "The apps and games you already use run normally."
+   },
+   {
+    "k": "Price range",
+    "other": "Options vary by brand.",
+    "intel": "AI-ready and full AI PC options across budgets."
+   }
+  ],
+  "closing": "Intel: no weak spot, and every app and game you already use runs normally.",
+  "apps": "Check your apps",
+  "runs": "Runs normally",
+  "note": "Only checked apps are shown. Ask staff about anything else."
+ },
+ "finish": {
+  "fun": "Was that fun?",
+  "intent": "How much do you want an AI PC now?",
+  "code": "Your claim code",
+  "code_hint": "Show this at billing",
+  "my_card": "My card",
+  "parent_card": "Convince my parents",
+  "scan_me": "Scan to open WhatsApp with your card",
+  "scan_parent": "Scan to send your parents the facts",
+  "qr_offline": "QR is offline. Write down your code: {code}",
+  "initials": "Score {score}. Add your initials:",
+  "initials_label": "Initials",
+  "save": "Save",
+  "rank": "You are number {rank} today!",
+  "saved": "Saved!",
+  "replay": "Play the other rounds",
+  "done": "Done"
+ },
+ "lead": {
+  "toggle": "Get offers on your phone (18+)",
+  "age": "I am 18 or older",
+  "name": "Your name",
+  "phone": "Phone number",
+  "consent": "I agree that {store} may contact me about this laptop. My number is stored on this store device only and deleted on request.",
+  "send": "Send",
+  "need_consent": "Please tick the consent box.",
+  "thanks": "Thanks! Staff will be in touch.",
+  "error": "Could not save right now. Ask staff."
+ },
+ "wa": {
+  "header": "My Looks vs Legs result at {store}",
+  "persona": "I am a {persona}",
+  "emi": "About {amount} per month for {months} months (indicative)",
+  "shelf": "Shelf: {shelf}",
+  "ticks": "Sticker Test:",
+  "code": "Claim code: {code}",
+  "parent_header": "Why this laptop",
+  "parent_lines": [
+   "Its AI works even without internet.",
+   "It lasts longer: built for the next few years, with a big battery.",
+   "It keeps files on the laptop instead of sending them away."
+  ],
+  "price": "Price: {price}",
+  "store": "Store: {store}"
+ },
+ "handoff": {
+  "title": "Want to see it for real?",
+  "shelf": "Show me on shelf",
+  "try": "Try it for real",
+  "try_sub": "Proof Passport: 3 quick tests",
+  "staff_coming": "Staff are on the way. Find it at {shelf}.",
+  "new": "New game",
+  "auto": "This screen resets in 20 seconds."
+ },
+ "passport": {
+  "title": "Proof Passport",
+  "live": "Live on this laptop",
+  "recorded": "Recorded demo",
+  "stamped": "Stamped",
+  "watch": "Watch demo",
+  "stamp_btn": "Staff: stamp",
+  "done": "Finish",
+  "error": "Stamp needs a staff login and the store server.",
+  "offline": {
+   "title": "Offline test",
+   "steps": [
+    "Turn on Airplane mode.",
+    "Ask the AI to summarise or make an image.",
+    "Watch it finish with no internet."
+   ],
+   "demo": [
+    "Airplane mode: on",
+    "Summarising your notes...",
+    "Done. No internet used."
+   ]
+  },
+  "cool": {
+   "title": "Cool and quiet test",
+   "steps": [
+    "Start a video call with background blur.",
+    "Open Task Manager.",
+    "See the AI engine work while the processor stays low."
+   ],
+   "demo": [
+    "Background blur: on",
+    "AI engine: busy",
+    "Processor: low and cool"
+   ]
+  },
+  "sticker": {
+   "title": "Sticker test for real",
+   "steps": [
+    "Find Core Ultra and Series 3.",
+    "Find the AI PC badge or verified tick.",
+    "Find 16 GB and the battery Wh."
+   ],
+   "demo": [
+    "Tick 1: Core Ultra, Series 3",
+    "Tick 2: AI PC badge",
+    "Tick 3: 16 GB and Wh listed"
+   ]
+  }
+ },
+ "colours": {
+  "Silver": "Silver",
+  "Graphite": "Graphite",
+  "Black": "Black",
+  "Grey": "Grey",
+  "Blue": "Blue",
+  "Pink": "Pink",
+  "Lilac": "Lilac",
+  "Mint": "Mint",
+  "Green": "Green",
+  "White": "White",
+  "Gold": "Gold"
+ },
+ "staff": {
+  "pin": "Staff PIN",
+  "pin_wrong": "Wrong PIN. Try again.",
+  "offline": "Store server not reachable.",
+  "close": "Back to game",
+  "tabs": {
+   "home": "Home",
+   "live": "Live alerts",
+   "redeem": "Redeem code",
+   "objections": "Objections",
+   "certify": "Certification",
+   "dashboard": "Dashboard",
+   "catalog": "Catalog",
+   "claims": "Claims",
+   "passport": "Demo unit",
+   "settings": "Settings",
+   "data": "Data"
+  },
+  "home": {
+   "title": "Staff mode",
+   "who": "Your name or staff id",
+   "who_ph": "e.g. ravi",
+   "assisted": "Assisted Play: show cue cards during the game",
+   "mode": "Game mode for shoppers",
+   "mode_standard": "Standard (3 min)",
+   "mode_quick": "Quick (2 min)",
+   "start": "Start a game for a shopper",
+   "quickstart": "Quick-start card",
+   "logout": "Lock staff mode",
+   "phone": "Scan on your phone (store Wi-Fi) for live shopper alerts:"
+  },
+  "live": {
+   "title": "Live shopper alerts",
+   "sub": "Updates every 5 seconds. Tap I'm going, then walk to the shelf.",
+   "none": "No shoppers waiting right now.",
+   "why_shelf": "Tapped Show me on shelf",
+   "why_intent": "Keen shopper (4 or 5 out of 5)",
+   "claimed": "{who} is going",
+   "going": "I'm going",
+   "card": "Sales card",
+   "offline": "Cannot reach the store server. Check the Wi-Fi.",
+   "sec": "{n}s ago",
+   "min": "{n} min ago"
+  },
+  "assist": {
+   "battery": "Battery {wh} Wh: a bigger Wh number means a longer day. Real life depends on the model.",
+   "memory": "{ram} GB memory: 16 GB or more keeps AI apps and many tabs smooth.",
+   "ultra": "Full AI PC. {c1} {c6}",
+   "core3": "AI-ready laptop. {c7} Recommend Core Ultra Series 3 if the budget allows.",
+   "say": "3 things to say",
+   "close": "3-step close",
+   "close_steps": [
+    "Sticker Test on the shelf together.",
+    "Proof Passport on the demo unit (airplane mode test).",
+    "Show EMI per month and today's store offer."
+   ],
+   "compare": "Honest compare (only if asked)",
+   "never": "Never say best, fastest or most secure. Always say up to. Never run down another brand."
+  },
+  "redeem": {
+   "title": "Redeem a claim code",
+   "code": "CODE",
+   "find": "Find",
+   "found": "Found: {persona}. Which laptop was sold?",
+   "sold": "Sold",
+   "no_sale": "No sale",
+   "not_found": "Code not found. Check the 4 characters.",
+   "done_sold": "Sale logged. Thank you!",
+   "done_no": "Logged as no sale."
+  },
+  "qs": {
+   "title": "Looks vs Legs: staff quick-start",
+   "sub": "Read once. It takes 60 seconds.",
+   "print": "Print",
+   "sections": [
+    {
+     "h": "Start a game",
+     "items": [
+      "Tap the screen. Pick language. Tap Start.",
+      "Busy day? Staff mode > Home > Quick (2 min).",
+      "Hold the bottom-right corner for 2 seconds to open staff mode."
+     ]
+    },
+    {
+     "h": "When a shopper finishes, say",
+     "items": [
+      "\"Let me show you your match on the shelf.\"",
+      "\"Want to try the airplane mode test on the real laptop?\"",
+      "\"Here is the EMI per month and today's offer.\""
+     ]
+    },
+    {
+     "h": "Read an alert",
+     "items": [
+      "Open the alerts page on your phone (QR in Staff mode > Home).",
+      "It shows the persona, the laptops and the shelf.",
+      "Tap I'm going, walk over, open the Sales card."
+     ]
+    },
+    {
+     "h": "Redeem a code at billing",
+     "items": [
+      "Staff mode > Redeem code.",
+      "Type the 4-character code from the shopper's screen or WhatsApp.",
+      "Pick the laptop sold, or tap No sale."
+     ]
+    }
+   ]
+  },
+  "cert": {
+   "title": "AI PC Certification",
+   "sub": "Play once with cue cards, then answer 5 quick questions. Pass with 4 of 5.",
+   "play": "Play once with tips",
+   "quiz": "Take the quiz",
+   "q": "Question {n} of {total}",
+   "pass": "AI PC Certified!",
+   "fail": "Almost there",
+   "score": "{score} of {total} correct",
+   "save": "Save my certificate",
+   "retry": "Try again",
+   "badge": "AI PC Certified"
+  },
+  "quiz": [
+   {
+    "q": "What is the AI engine inside the chip?",
+    "options": [
+     "A part of the chip (NPU) that runs AI on the laptop itself, fast and cool",
+     "A cloud service that needs Wi-Fi",
+     "A bigger battery"
+    ],
+    "answer": 0,
+    "why": "The NPU runs AI on the laptop, so it works offline and keeps files local."
+   },
+   {
+    "q": "Core Ultra Series 3 vs Core Series 3?",
+    "options": [
+     "They are the same",
+     "Core Ultra Series 3 is the full AI PC; Core Series 3 is AI-ready with a lighter AI engine",
+     "Core Series 3 is faster at AI"
+    ],
+    "answer": 1,
+    "why": "Core Ultra Series 3 has an NPU up to 50 TOPS. Core Series 3 is AI-ready (some models 17 TOPS)."
+   },
+   {
+    "q": "What are the 3 Sticker Test checks?",
+    "options": [
+     "Colour, price, weight",
+     "Core Ultra + Series 3; AI PC badge or verified tick; 16 GB and battery Wh listed",
+     "Brand, screen size, warranty"
+    ],
+    "answer": 1,
+    "why": "Three ticks a shopper can check on any shelf in 10 seconds."
+   },
+   {
+    "q": "Shopper says: Snapdragon has more TOPS. Best answer?",
+    "options": [
+     "Snapdragon is bad",
+     "True, Qualcomm leads NPU TOPS, but TOPS is not the daily experience: which apps and games do you use? x86 runs them without emulation, and battery is near parity",
+     "TOPS do not matter at all"
+    ],
+    "answer": 1,
+    "why": "Be honest, never run down a brand, and move the talk to their apps."
+   },
+   {
+    "q": "Which claim must you never make?",
+    "options": [
+     "Up to 27 hours video playback on the top configuration",
+     "This is the fastest and most secure laptop ever",
+     "Battery depends on Wh and model"
+    ],
+    "answer": 1,
+    "why": "Never say best, fastest or most secure. Always say up to."
+   }
+  ],
+  "dash": {
+   "started": "Games started",
+   "completed": "Completed",
+   "completion": "Completion rate",
+   "median": "Median length",
+   "fun": "Fun (thumbs up)",
+   "lift": "Intent lift",
+   "comprehension": "Shelf Sniper 2+ correct",
+   "not_looks": "Not a pure looks/price pick",
+   "shelf": "Shelf taps",
+   "shares": "WhatsApp cards",
+   "share_pct": "Shelf or share rate",
+   "leads": "Leads",
+   "alerts": "Alerts handled",
+   "alerts_2min": "Handled within 2 min",
+   "response": "Average response",
+   "passport": "Passport (keen shoppers)",
+   "redemptions": "Codes redeemed",
+   "sales": "Sales logged",
+   "top": "Top recommended laptops",
+   "team": "Staff leaderboard",
+   "name": "Name",
+   "cert": "Certified",
+   "assisted": "Assisted",
+   "handled": "Alerts",
+   "redeemed": "Codes",
+   "sold": "Sales"
+  },
+  "catalog": {
+   "import": "Import CSV",
+   "export": "Export CSV",
+   "model": "Model",
+   "price": "Price",
+   "tier": "Tier",
+   "shelf": "Shelf",
+   "stock": "In stock",
+   "verified": "Verified",
+   "done": "Imported {n} laptops."
+  },
+  "claims": {
+   "sub": "Only these facts may appear in the game or staff cards. Verify each date before rollout.",
+   "verified": "verified",
+   "source": "source"
+  },
+  "passport": {
+   "sub": "Tick each item when the demo laptop is ready. If any item is off, the game plays the recorded demo instead.",
+   "steps": "Staff steps for each stamp"
+  },
+  "set": {
+   "store_name": "Store name",
+   "reward_text": "Reward text (shown on attract and passport)",
+   "emi_note": "EMI note (for example interest terms)",
+   "header_logo": "Header logo path (only where brand rules allow)",
+   "emi_months": "EMI months",
+   "staff_score": "Staff score to beat",
+   "lead_retention_days": "Lead retention (days)",
+   "default_language": "Default language",
+   "default_mode": "Default mode",
+   "compare_enabled": "Compare screen for shoppers (only after brand and legal approval)",
+   "live_proof_enabled": "Live Proof on the demo unit",
+   "passport_enabled": "Proof Passport",
+   "staff_pin": "Staff PIN (4 digits)",
+   "save": "Save settings",
+   "saved": "Saved."
+  },
+  "data": {
+   "events": "Events CSV",
+   "leads": "Leads CSV",
+   "redemptions": "Redemptions CSV",
+   "sessions": "Sessions CSV",
+   "lb": "Leaderboard",
+   "reset": "Reset today's leaderboard",
+   "confirm": "Reset today's leaderboard?",
+   "reset_done": "Leaderboard reset.",
+   "privacy": "Privacy",
+   "privacy_text": "Gameplay is anonymous. Events older than 30 days and leads past the retention period are deleted automatically when the server starts. Delete a lead on request from the leads CSV and the database."
+  }
+ },
+ "game": {
+  "inbox": "Tasks",
+  "inbox_empty": "All clear. Next task coming...",
+  "chip_aipc": "Intel Core Ultra · Series 3",
+  "chip_typical": "Older chip",
+  "pick_task_first": "Tap a task first",
+  "waiting": "{n} waiting",
+  "late": "Late",
+  "missed": "Missed!",
+  "cant": "Not possible",
+  "dead": "Battery dead. Day over.",
+  "day_over": "Day over",
+  "gpu_arc": "Intel Arc graphics",
+  "gpu_basic": "Basic graphics",
+  "no_npu": "No AI engine",
+  "how": "Tap a task, then tap an engine to run it. Or drag it there.",
+  "start_day": "Start the day",
+  "your_pick": "Your pick: {colour}",
+  "popular_pick": "Most picked: {colour}",
+  "looks_10": "Looks 10/10",
+  "aipc_sub": "Intel Core Ultra Series 3 · 16 GB"
+ },
+ "engine_hint": {
+  "missing": "Not in this chip",
+  "local": "Needs an AI engine",
+  "arc": "Needs Intel Arc graphics",
+  "kind": "Can't run this here",
+  "gone": "Too late",
+  "best": "Best choice",
+  "npu_ai": "Best: cool, fast, no Wi-Fi",
+  "cpu_ai": "Works, but slow and hot",
+  "gpu_ai_basic": "Slow, one at a time",
+  "gpu_ai_arc": "Fast, uses more power",
+  "cpu_gfx": "Slow and hot",
+  "ok": "Works",
+  "cloud_0": "No Wi-Fi: it will get stuck",
+  "cloud_1": "Weak Wi-Fi: slow",
+  "cloud_2": "Uses Wi-Fi",
+  "leaves": "your file leaves the laptop",
+  "busy": "busy, it will wait"
+ },
+ "kind": {
+  "cpu": "Everyday",
+  "ai": "AI task",
+  "gfx": "Graphics",
+  "private": "Private"
+ },
+ "wifi": {
+  "0": "No Wi-Fi",
+  "1": "Weak Wi-Fi",
+  "2": "Wi-Fi OK"
+ },
+ "heat": {
+  "cool": "Cool",
+  "warm": "Warm",
+  "hot": "Hot",
+  "throttle": "Overheating"
+ },
+ "tasks": {
+  "open_lecture": "Open lecture video",
+  "captions": "Live captions",
+  "summary": "Summarise lecture",
+  "save_notes": "Save notes",
+  "join_call": "Join video call",
+  "blur": "Blur messy room",
+  "noise": "Remove cafe noise",
+  "resume": "Polish resume with AI",
+  "share_screen": "Share screen",
+  "import_clips": "Import clips",
+  "remove_bg": "Remove background",
+  "subtitles": "Auto subtitles",
+  "render": "Render reel",
+  "upscale": "Sharpen thumbnail",
+  "launch_game": "Launch game",
+  "frames": "Game frames",
+  "voice_noise": "Clean voice chat",
+  "frame_boost": "AI frame boost",
+  "assistant": "AI assistant",
+  "file_search": "Search files by meaning",
+  "translate": "Live translate",
+  "restyle": "AI photo restyle"
+ },
+ "scene": {
+  "lecture": {
+   "clock": "9:00 AM",
+   "title": "Online lecture on the bus",
+   "tip": "No Wi-Fi on the bus. Weak hostel Wi-Fi later.",
+   "app": "Lecture: Data Structures",
+   "cap_wait": "Captions loading...",
+   "cap_on": "...so a stack is last in, first out...",
+   "cap_fail": "No captions. What did he say?",
+   "summary": "AI summary",
+   "points": [
+    "Stack: last in, first out",
+    "Queue: first in, first out",
+    "Exam: Unit 3 matters"
+   ],
+   "sum_fail": "No summary",
+   "saved": "Notes saved"
+  },
+  "interview": {
+   "clock": "1:00 PM",
+   "title": "Internship interview from a cafe",
+   "tip": "Cafe Wi-Fi drops halfway.",
+   "app": "Video call",
+   "them": "Interviewer",
+   "you": "You",
+   "blurred": "Background blurred",
+   "connecting": "Connecting...",
+   "clatter": "CLANG!",
+   "clatter2": "Blender noise!",
+   "clean": "Voice clear",
+   "resume": "Resume.pdf (sample)",
+   "polished": "Polished"
+  },
+  "reel": {
+   "clock": "5:00 PM",
+   "title": "Edit a reel before the trend dies",
+   "tip": "Hostel Wi-Fi keeps dropping.",
+   "app": "Reel editor",
+   "subs": "POV: you finished the assignment",
+   "render": "Rendering",
+   "posted": "Posted!",
+   "trend_dead": "Trend's dead",
+   "thumb": "Thumbnail"
+  },
+  "game": {
+   "clock": "9:00 PM",
+   "title": "Game night with the squad",
+   "tip": "Games need real graphics power.",
+   "app": "Ranked match",
+   "boost": "AI frame boost",
+   "loading": "Loading...",
+   "lag": "LAG!",
+   "squad_noise": "Squad hears your fan and the TV",
+   "squad_clear": "Squad: loud and clear",
+   "squad_fail": "Squad: we can't hear you"
+  },
+  "future": {
+   "clock": "2 years later",
+   "title": "New AI apps arrive",
+   "tip": "Some new AI apps run only on an AI engine.",
+   "app": "App store",
+   "when": "2 years later",
+   "installed": "Installed"
+  }
+ },
+ "coach": {
+  "tap_task": "A task! <b>Tap it.</b>",
+  "everyday": "Everyday task. Tap the <b>Processor</b> to run it.",
+  "ai_task": "An <b>AI task</b>. Tap it.",
+  "no_engine": "This laptop has <b>no AI engine</b>. The <b>Processor</b> can do it, but slowly, and it heats up. The <b>Cloud</b> needs Wi-Fi, and the bus has none. Your call!",
+  "ai_task_aipc": "Same AI task. Tap it.",
+  "use_npu": "Send it to the <b>AI Engine</b>. Built for AI: cool, fast, no Wi-Fi needed."
+ },
+ "react": {
+  "captions": {
+   "done": "Captions on. Not missing a word.",
+   "late": "Captions came too late.",
+   "fail": "Missed half the lecture!"
+  },
+  "summary": {
+   "done": "Lecture summarised. Exam sorted.",
+   "fail": "No summary. Long night ahead."
+  },
+  "blur": {
+   "done": "Messy room hidden. Phew.",
+   "late": "Blur came late. They saw the laundry.",
+   "fail": "Interviewer: Is that... laundry?"
+  },
+  "noise": {
+   "done": "Cafe noise gone.",
+   "fail": "Interviewer: Sorry, I can't hear you!"
+  },
+  "resume": {
+   "done": "Resume polished."
+  },
+  "render": {
+   "done": "Reel posted! Likes rolling in.",
+   "late": "Posted late. Trend moved on.",
+   "fail": "Trend's over. Reel flopped."
+  },
+  "remove_bg": {
+   "fail": "Messy hostel room in your reel."
+  },
+  "frames": {
+   "done": "Smooth game. Squad wins!",
+   "late": "Choppy frames. Barely survived.",
+   "fail": "Squad: bro you're lagging!"
+  },
+  "voice_noise": {
+   "done": "Voice chat crystal clear.",
+   "fail": "Squad can't hear you."
+  },
+  "frame_boost": {
+   "done": "AI frame boost on!",
+   "fail": "Frame boost needs Intel Arc graphics."
+  },
+  "assistant": {
+   "done": "AI assistant installed.",
+   "fail": "This AI app needs an AI engine."
+  },
+  "file_search": {
+   "fail": "Can't search files here: needs an AI engine."
+  },
+  "translate": {
+   "fail": "Live translate needs an AI engine."
+  },
+  "leak": "Your resume just left the laptop.",
+  "stall": "Stuck: no Wi-Fi",
+  "hot": "Overheating! Everything slows down."
+ },
+ "swap": {
+  "kicker": "Your pick got {done} of {total} tasks done on time.",
+  "title": "Same day. Same tasks. New chip.",
+  "old_chip": "Older chip",
+  "new_chip": "Intel Core Ultra · Series 3",
+  "cpu_line": "fast response for everyday apps",
+  "gpu_line": "games, video and heavy AI",
+  "npu_line": "built for all-day AI: cool, quiet, works offline",
+  "go": "Play the same day",
+  "duel_next": "Player 2 plays the Intel AI PC."
+ },
+ "results": {
+  "title": "Same day. Two laptops.",
+  "on_time": "Tasks done on time",
+  "battery": "Battery left",
+  "overheats": "Times it overheated",
+  "wifi_fails": "Stuck waiting for Wi-Fi",
+  "leaks": "Files sent off the laptop",
+  "games": "Smooth game rounds",
+  "future": "New AI apps that ran",
+  "score": "Score",
+  "dead": "Dead",
+  "you_said": "You said this matters",
+  "verdict": "The Intel AI PC got {n} more tasks done. Same day, same player.",
+  "verdict_even": "Same result this time.",
+  "caption": "Simulated from your own taps. Real results vary by app and model.",
+  "why": "Why?",
+  "inside_title": "What happened inside the chip",
+  "in_cpu_t": "Processor",
+  "in_cpu": "Fast for everyday apps. AI on the processor works, but it runs hot, slow and drains the battery.",
+  "in_gpu_t": "Graphics",
+  "in_gpu": "Games, video and heavy AI. Intel Arc graphics adds AI frame boost on supported games.",
+  "in_npu_t": "AI Engine",
+  "in_npu": "Built for AI that runs all day: blur, noise removal, captions. Cool, quiet, light on battery, and it works offline.",
+  "in_cloud_t": "Cloud AI",
+  "in_cloud": "Needs good Wi-Fi, and your files leave the laptop. AI PCs let apps keep the AI on the laptop."
+ },
+ "powers": {
+  "offline": "AI ran without Wi-Fi",
+  "private": "Files stayed on the laptop",
+  "cool": "Never overheated",
+  "allday": "Battery to spare",
+  "smooth": "Smooth game night",
+  "future": "Ready for new AI apps",
+  "spotter": "Spotted the real AI PC"
+ }
+}

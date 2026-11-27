@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07090f">
+<title>Looks vs Legs - Staff</title>
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="staff-page">
+<main id="staff-root"></main>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script type="module">
+  import { loadAll, t } from '/js/i18n.js';
+  import { loadBundle, staffToken } from '/js/api.js';
+  import { askPin } from '/js/staff/staff.js';
+  import { mountLive } from '/js/staff/live.js';
+  import { mountQuickstart } from '/js/staff/quickstart.js';
+  const root = document.getElementById('staff-root');
+  await loadAll();
+  if (location.pathname.endsWith('quickstart')) {
+    mountQuickstart(root);
+  } else {
+    const bundle = await loadBundle();
+    const who = () => localStorage.getItem('lvl_phone_staff') || 'staff';
+    root.innerHTML = `<div class="field"><label>${t('staff.home.who')}</label><input class="who" value="${who()}"></div><div class="live-host"></div>`;
+    root.querySelector('.who').onchange = e => localStorage.setItem('lvl_phone_staff', e.target.value.trim());
+    const start = () => mountLive(root.querySelector('.live-host'), bundle, who);
+    if (staffToken()) start();
+    else askPin().then(start, () => location.reload());
+  }
+</script>
+</body>
+</html>

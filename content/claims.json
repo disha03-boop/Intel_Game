@@ -1,0 +1,240 @@
+[
+  {
+    "id": "C1",
+    "text": "Intel Core Ultra Series 3 NPU delivers up to 50 TOPS.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+    "source_type": "vendor, press",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R3",
+      "staff"
+    ]
+  },
+  {
+    "id": "C1b",
+    "text": "Arc integrated GPU on top models adds up to about 120 TOPS for heavier AI.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+    "source_type": "vendor, press",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R3",
+      "staff"
+    ]
+  },
+  {
+    "id": "C1c",
+    "text": "Up to 180 TOPS across CPU, GPU and NPU.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+    "source_type": "vendor",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "staff"
+    ]
+  },
+  {
+    "id": "C2",
+    "text": "Up to 27 hours video playback on Intel's top reference configuration.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/newsroom/home.html",
+    "source_type": "vendor",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R5",
+      "staff"
+    ]
+  },
+  {
+    "id": "C2b",
+    "text": "About 9 hours in a Teams call and about 7 hours UL Procyon on a typical configuration.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/newsroom/home.html",
+    "source_type": "vendor, press",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R5",
+      "staff"
+    ]
+  },
+  {
+    "id": "C3",
+    "text": "Battery life depends on battery size (Wh) and model.",
+    "tier_scope": "all",
+    "source_url": "https://www.intel.com/content/www/us/en/support/articles/000006972/processors.html",
+    "source_type": "press",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R5",
+      "match",
+      "staff"
+    ]
+  },
+  {
+    "id": "C5",
+    "text": "XeSS 3 multi-frame generation gives up to 3x frames on supported games.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/products/docs/discrete-gpus/arc/technology/xess.html",
+    "source_type": "vendor, analyst",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R4",
+      "staff"
+    ]
+  },
+  {
+    "id": "C5b",
+    "text": "12-Xe-core models are stronger for gaming than 4-Xe-core models.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+    "source_type": "vendor",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R4",
+      "staff"
+    ]
+  },
+  {
+    "id": "C6",
+    "text": "Series 3 can run language-model tasks locally, reducing reliance on internet and keeping data on device.",
+    "tier_scope": "ultra, core3",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+    "source_type": "vendor",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R1",
+      "R2",
+      "parent_card",
+      "staff"
+    ]
+  },
+  {
+    "id": "C7",
+    "text": "Intel Core Series 3 is AI-ready (up to 40 platform TOPS); some models list an NPU of 17 TOPS.",
+    "tier_scope": "core3",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/core.html",
+    "source_type": "vendor, retail listing",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "sticker_test",
+      "staff"
+    ]
+  },
+  {
+    "id": "C8",
+    "text": "Core Ultra 5 and 7 Series 3 list about 47 and 49 TOPS NPU in India.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.intel.com/content/www/us/en/products/details/processors/core-ultra.html",
+    "source_type": "retail listing",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "staff"
+    ]
+  },
+  {
+    "id": "C9",
+    "text": "Copilot+ PC requires a 40+ TOPS NPU.",
+    "tier_scope": "ultra",
+    "source_url": "https://learn.microsoft.com/en-us/windows/ai/npu-devices/",
+    "source_type": "platform",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R6",
+      "staff"
+    ]
+  },
+  {
+    "id": "C10",
+    "text": "Arm vs x86 app compatibility is checked per app; unverified apps stay hidden.",
+    "tier_scope": "all",
+    "source_url": "https://learn.microsoft.com/en-us/windows/arm/overview",
+    "source_type": "analyst, per app",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "compare",
+      "staff"
+    ]
+  },
+  {
+    "id": "C11",
+    "text": "Qualcomm leads NPU TOPS (Snapdragon X2 Elite 80 TOPS); AMD leads extreme integrated graphics; Intel minimises trade-offs and keeps x86 compatibility.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.qualcomm.com/laptops/products/snapdragon-x2-elite",
+    "source_type": "analyst",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "compare",
+      "staff"
+    ]
+  },
+  {
+    "id": "C12",
+    "text": "Intel AI Playground runs generative AI locally on Core Ultra Series 3 and Core Series 3 (Essentials needs 12 GB or more RAM).",
+    "tier_scope": "ultra, core3",
+    "source_url": "https://github.com/intel/AI-Playground",
+    "source_type": "vendor",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "R1",
+      "passport",
+      "staff"
+    ]
+  },
+  {
+    "id": "C13",
+    "text": "Some Windows AI features are designed for Copilot+ PCs.",
+    "tier_scope": "ultra",
+    "source_url": "https://www.microsoft.com/en-us/windows/copilot-plus-pcs",
+    "source_type": "platform",
+    "verified_on": "2026-11-27",
+    "status": "amber",
+    "shown_in": [
+      "R6",
+      "staff"
+    ]
+  },
+  {
+    "id": "C14",
+    "text": "Intel AI PCs combine three AI engines in one chip: the CPU for fast response, the GPU for high-throughput AI and graphics, and the NPU as a dedicated low-power engine for sustained AI.",
+    "tier_scope": "ultra, core3",
+    "source_url": "https://www.intel.com/content/www/us/en/products/docs/processors/core-ultra/ai-pc.html",
+    "source_type": "vendor",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "game",
+      "results",
+      "staff"
+    ]
+  },
+  {
+    "id": "C15",
+    "text": "Windows Studio Effects (background blur, voice focus) run on the NPU of supported AI PCs.",
+    "tier_scope": "ultra",
+    "source_url": "https://learn.microsoft.com/en-us/windows/ai/studio-effects/",
+    "source_type": "platform",
+    "verified_on": "2026-11-27",
+    "status": "verify_before_rollout",
+    "shown_in": [
+      "game",
+      "passport",
+      "staff"
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "A", "colour": "Lilac", "price_inr": 54990, "thickness_mm": 15.9, "chip": "Intel Core i5 11th Gen", "engine": "none", "ram_gb": 8, "battery_wh": 42},
+  {"id": "B", "colour": "Blue", "price_inr": 64990, "thickness_mm": 17.9, "chip_key": "chip.older", "engine": "none", "ram_gb": 8, "battery_wh": 50},
+  {"id": "C", "colour": "Silver", "price_inr": 75990, "thickness_mm": 17.9, "chip": "Intel Core 5 Series 3", "engine": "ai_ready", "ram_gb": 16, "battery_wh": 50},
+  {"id": "D", "colour": "Graphite", "price_inr": 92990, "thickness_mm": 16.9, "chip": "Intel Core Ultra 5 Series 3", "engine": "ai_pc", "ram_gb": 16, "battery_wh": 59}
+]

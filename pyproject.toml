@@ -1,0 +1,13 @@
+[project]
+name = "looks-vs-legs"
+version = "1.0.0"
+description = "Looks vs Legs: an offline in-store AI PC game"
+requires-python = ">=3.11"
+dependencies = ["fastapi", "uvicorn", "segno"]
+
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

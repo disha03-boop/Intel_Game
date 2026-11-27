@@ -1,0 +1,16 @@
+{
+  "note": "Only entries with verified true are shown to shoppers. Re-check each entry before rollout.",
+  "apps": [
+    {"id": "office", "name": "Microsoft Office", "kind": "app", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "chrome", "name": "Chrome", "kind": "app", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "zoom", "name": "Zoom", "kind": "app", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "vscode", "name": "VS Code", "kind": "app", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "premiere", "name": "Premiere Pro", "kind": "app", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "tally", "name": "Tally Prime", "kind": "app", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "autocad", "name": "AutoCAD", "kind": "app", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "steam", "name": "Steam games", "kind": "game", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "valorant", "name": "Valorant", "kind": "game", "verified": true, "verified_on": "2026-11-27"},
+    {"id": "gta5", "name": "GTA V", "kind": "game", "verified": false, "verified_on": ""},
+    {"id": "bgmi", "name": "BGMI (emulator)", "kind": "game", "verified": false, "verified_on": ""}
+  ]
+}

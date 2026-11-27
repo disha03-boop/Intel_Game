@@ -1,0 +1,7 @@
+{
+  "sniper": {"seconds_per_question": 8, "bonus_per_correct": 300, "spotter_at": 2},
+  "powers": {"allday_battery": 40},
+  "personas": {"Privacy": "vault_keeper", "Battery": "unplugged_nomad", "Gaming": "frame_warrior", "Speed": "reel_machine", "Looks": "aesthetic_creator", "Price": "smart_spender"},
+  "budget_bands": ["u60", "60_80", "80_100", "100_130", "130p"],
+  "idle_reset_ms": 20000
+}

@@ -1,0 +1,38 @@
+{
+  "intent": {
+    "en": "Ask: what do you use a laptop for?",
+    "hinglish": "Poochho: laptop pe kya karte ho?",
+    "hi": "पूछें: लैपटॉप पर क्या करते हो?",
+    "kn": "ಕೇಳಿ: ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿ ಏನು ಮಾಡ್ತೀರಾ?"
+  },
+  "gut": {
+    "en": "Say: just pick the one you like.",
+    "hinglish": "Bolo: jo pasand aaye woh utha lo.",
+    "hi": "बोलें: जो पसंद आए वो चुन लो।",
+    "kn": "ಹೇಳಿ: ಇಷ್ಟವಾದದ್ದನ್ನು ಆರಿಸಿ."
+  },
+  "act1": {
+    "en": "No AI engine here. Watch the heat and the Wi-Fi.",
+    "hinglish": "Isme AI engine nahi. Heat aur Wi-Fi dekho.",
+    "hi": "इसमें AI इंजन नहीं है। गर्मी और वाई-फ़ाई देखिए।",
+    "kn": "ಇದರಲ್ಲಿ AI ಎಂಜಿನ್ ಇಲ್ಲ. ಬಿಸಿ ಮತ್ತು ವೈ-ಫೈ ನೋಡಿ."
+  },
+  "act2": {
+    "en": "Same day. Send AI tasks to the AI Engine.",
+    "hinglish": "Wahi din. AI tasks AI Engine ko bhejo.",
+    "hi": "वही दिन। AI काम AI इंजन को भेजिए।",
+    "kn": "ಅದೇ ದಿನ. AI ಕೆಲಸಗಳನ್ನು AI ಎಂಜಿನ್‌ಗೆ ಕಳುಹಿಸಿ."
+  },
+  "sniper": {
+    "en": "Now you spot the real AI PC.",
+    "hinglish": "Ab asli AI PC pehchano.",
+    "hi": "अब असली AI PC पहचानो।",
+    "kn": "ಈಗ ನಿಜವಾದ AI PC ಗುರುತಿಸಿ."
+  },
+  "match": {
+    "en": "Say: let me show you this one on the shelf.",
+    "hinglish": "Bolo: chalo shelf pe dikhata hoon.",
+    "hi": "बोलें: चलिए शेल्फ़ पर दिखाता हूँ।",
+    "kn": "ಹೇಳಿ: ಬನ್ನಿ ಶೆಲ್ಫ್‌ನಲ್ಲಿ ತೋರಿಸ್ತೀನಿ."
+  }
+}
